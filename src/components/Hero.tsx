@@ -68,19 +68,19 @@ export default function Hero() {
                     className="flex flex-col items-center gap-6 pt-12 border-t border-white/5"
                     variants={itemVariants}
                 >
-                    <p className="text-sm text-text-secondary font-medium">Download the FIXIT app today</p>
+                    <p className="text-sm text-text-secondary font-medium">The FIXIT app is coming soon</p>
                     <div className="flex gap-4">
                         <button className="flex items-center gap-2 bg-black text-white px-5 py-3 rounded-lg border border-white/10 hover:border-white/30 transition-all">
                             <Apple size={20} />
                             <div className="text-left">
-                                <p className="text-[9px] uppercase leading-none opacity-60">Download on the</p>
+                                <p className="text-[9px] uppercase leading-none opacity-60">Coming soon on</p>
                                 <p className="text-sm font-bold leading-tight">App Store</p>
                             </div>
                         </button>
                         <button className="flex items-center gap-2 bg-black text-white px-5 py-3 rounded-lg border border-white/10 hover:border-white/30 transition-all">
                             <Play size={20} fill="currentColor" />
                             <div className="text-left">
-                                <p className="text-[9px] uppercase leading-none opacity-60">Get it on</p>
+                                <p className="text-[9px] uppercase leading-none opacity-60">Coming soon on</p>
                                 <p className="text-sm font-bold leading-tight">Google Play</p>
                             </div>
                         </button>
